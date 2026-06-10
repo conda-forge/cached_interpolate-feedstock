@@ -28,7 +28,6 @@ requirements:
     - {{ compiler('c') }}
     - {{ stdlib("c") }}
   host:
-    - array-api-compat
     - cython
     - numpy
     - pip
@@ -37,6 +36,9 @@ requirements:
     - setuptools-scm
   run:
     - python
+    - array-api-compat
+    - array-api-extra
+    - numpy
 
 test:
   imports:
