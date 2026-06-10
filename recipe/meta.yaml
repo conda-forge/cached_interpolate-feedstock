@@ -52,6 +52,7 @@ test:
     - pytest
     - scipy
     - jax                                    # [python_impl == 'cpython' and target_platform == "linux-64"]
+    - pytorch                                # [python_impl == 'cpython' and target_platform == "linux-64"]
 
 about:
   home: https://github.com/ColmTalbot/cached_interpolation
