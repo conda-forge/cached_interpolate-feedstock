@@ -6,13 +6,13 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/cached_interpolate-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/cached_interpolate-{{ version }}.tar.gz
   sha256: 115c4d305120b98756a2bfc5d3cf532437cc874bec7a69c2ccf43bc0e0fc0cca
 
 build:
   skip: true  # [py<310 or python_impl == 'pypy']
   script: {{ PYTHON }} -m pip install . -vv
-  number: 0
+  number: 1
 
 requirements:
   build:
